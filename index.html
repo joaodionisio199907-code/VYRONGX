@@ -111,7 +111,8 @@ footer div div{display:flex;gap:26px;flex-wrap:wrap}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 .rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
 .rv.in{opacity:1;transform:none}
-@media (max-width:960px){.nl{display:none}nav .w{justify-content:space-between}.hero .w,.two,.dlb,.hd{grid-template-columns:1fr}.hd{gap:14px}.er{grid-template-columns:44px 1fr auto}.er p{grid-column:2/4;grid-row:2}.dlb>div+div{border:0;border-top:1px solid var(--ln)}.dl{grid-template-columns:1fr}section{padding:76px 0}}
+.lg{height:38px;padding:0 12px;font:500 12px var(--mf);letter-spacing:.06em;color:var(--dim);margin-left:-22px}.lg b{color:var(--tx);font-weight:500}
+@media (max-width:960px){.nl{display:none}.lg{margin-left:auto;margin-right:12px}nav .w{justify-content:space-between}.hero .w,.two,.dlb,.hd{grid-template-columns:1fr}.hd{gap:14px}.er{grid-template-columns:44px 1fr auto}.er p{grid-column:2/4;grid-row:2}.dlb>div+div{border:0;border-top:1px solid var(--ln)}.dl{grid-template-columns:1fr}section{padding:76px 0}}
 @media (max-width:560px){.w{padding:0 20px}.dlb>div{padding:30px 24px}.kp b{font-size:20px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
@@ -120,6 +121,7 @@ footer div div{display:flex;gap:26px;flex-wrap:wrap}
 <nav><div class="w">
   <a class="brand" href="#inicio"><img data-l alt="">VyronGx</a>
   <div class="nl"><a href="#producto">Navegador</a><a href="#vpn">VPN</a><a href="#red">Red Vyron</a><a href="#monedas">Monedas Vyron</a><a href="#seguridad">Seguridad</a><a href="#contacto">Contacto</a></div>
+  <button class="btn s lg" id="lg" type="button" aria-label="Language / Idioma">EN / ES</button>
   <a class="btn p s" href="#descargar">Descargar</a>
 </div></nav>
 
@@ -235,9 +237,53 @@ var $=function(s){return document.querySelector(s)};
 document.querySelectorAll('img[data-l]').forEach(function(i){i.src=L});
 var ic=document.createElement('link');ic.rel='icon';ic.href=L;document.head.appendChild(ic);
 function toast(t){var e=$('#toast');e.textContent=t;e.classList.add('show');setTimeout(function(){e.classList.remove('show')},3200)}
-$('#dlMain').addEventListener('click',function(e){if(DOWNLOAD_URL){this.href=DOWNLOAD_URL}else{e.preventDefault();toast('La descarga estará disponible próximamente.')}});
-$('#cf').addEventListener('submit',function(e){e.preventDefault();var s=encodeURIComponent('Contacto VyronGx — '+$('#cn').value),b=encodeURIComponent($('#cm').value+'\n\n'+$('#cn').value+' <'+$('#ce').value+'>');location.href='mailto:hola@vyrongx.com?subject='+s+'&body='+b});
-function count(el){var n=+el.dataset.n,t0=null;(function f(t){t0=t0||t;var p=Math.min((t-t0)/1500,1);el.textContent=Math.round(n*(1-Math.pow(1-p,3))).toLocaleString('es-ES');if(p<1)requestAnimationFrame(f)})(performance.now())}
+$('#dlMain').addEventListener('click',function(e){if(DOWNLOAD_URL){this.href=DOWNLOAD_URL}else{e.preventDefault();toast(T('La descarga estará disponible próximamente.'))}});
+$('#cf').addEventListener('submit',function(e){e.preventDefault();var s=encodeURIComponent(T('Contacto')+' VyronGx — '+$('#cn').value),b=encodeURIComponent($('#cm').value+'\n\n'+$('#cn').value+' <'+$('#ce').value+'>');location.href='mailto:hola@vyrongx.com?subject='+s+'&body='+b});
+function count(el){var n=+el.dataset.n,t0=null;(function f(t){t0=t0||t;var p=Math.min((t-t0)/1500,1);el.textContent=Math.round(n*(1-Math.pow(1-p,3))).toLocaleString(lang==='es'?'es-ES':'en-US');if(p<1)requestAnimationFrame(f)})(performance.now())}
+var EN={'VyronGx — Navegador, VPN y red propia':'VyronGx — Browser, VPN and a network of our own','VyronGx integra navegador, VPN gratuita y la Red Vyron, con recompensas en monedas Vyron.':'VyronGx combines a browser, a free VPN and the Vyron Network, with rewards in Vyron Coins.',
+'Navegador':'Browser','03 — Red Vyron':'03 — Vyron Network','vyrongx://inicio':'vyrongx://home','Red Vyron':'Vyron Network','Monedas Vyron':'Vyron Coins','Seguridad':'Security','Contacto':'Contact','Descargar':'Download',
+'Navegador · VPN · Red propia':'Browser · VPN · Own network','Una forma más':'A more','segura y abierta':'secure and open','de usar internet.':'way to use the internet.',
+'VyronGx reúne en un solo producto un navegador rápido, una VPN gratuita integrada y la Red Vyron, un entorno propio donde parte de las páginas funcionan incluso sin conexión wifi.':'VyronGx brings together a fast browser, a free built-in VPN and the Vyron Network, our own environment where part of the pages keep working even without a wifi connection.',
+'Descargar VyronGx':'Download VyronGx','Conocer el ecosistema':'Explore the ecosystem','Inicio':'Home','● VPN conectada':'● VPN connected','Busca o escribe una dirección web':'Search or enter a web address','Rastreadores':'Trackers','Conexión':'Connection','Monedas':'Coins','Vista ilustrativa de la interfaz.':'Illustrative view of the interface.',
+'Ecosistema':'Ecosystem','Cuatro piezas,':'Four parts,','un mismo producto.':'one product.',
+'Inicio con accesos rápidos, perfiles, permisos por sitio y control del rendimiento.':'Home page with quick shortcuts, profiles, per-site permissions and performance control.','Disponible':'Available',
+'VPN propia, gratuita e integrada. Se activa desde el navegador, sin aplicaciones adicionales.':'Our own VPN, free and built in. Turn it on from the browser, with no extra apps.','Integrada':'Built in',
+'Una red propia, donde navegador y desarrollo trabajan juntos, con páginas que funcionan sin wifi.':'A network of our own where browser and development work together, with pages that work without wifi.','En desarrollo':'In development',
+'Programa de recompensas por usar el ecosistema VyronGx.':'A rewards program for using the VyronGx ecosystem.',
+'01 — Navegador':'01 — Browser','Pensado para el trabajo diario y para el ocio.':'Built for everyday work and for leisure.','Un navegador ligero que te da control sobre lo que importa: tu tiempo, tus recursos y tus datos.':'A lightweight browser that gives you control over what matters: your time, your resources and your data.',
+'Inicio y accesos rápidos':'Home and quick shortcuts','Buscador, sitios favoritos y visitados recientemente en una sola pantalla.':'Search, favorite sites and recently visited pages on a single screen.',
+'Rendimiento adaptable':'Adaptive performance','Reduce los recursos de las pestañas inactivas para dejar potencia a tus aplicaciones y juegos.':'Cuts the resources used by inactive tabs to leave power for your apps and games.',
+'Perfiles y cuenta de Google':'Profiles and Google account','Perfiles independientes con opción de vincular tu cuenta de Google.':'Separate profiles with the option to link your Google account.',
+'Permisos por sitio':'Per-site permissions','Cámara, micrófono y cookies gestionados desde un panel claro.':'Camera, microphone and cookies managed from a clear panel.',
+'Navegación privada':'Private browsing','Pestañas de incógnito sin historial ni cookies guardadas.':'Incognito tabs with no saved history or cookies.',
+'Personalización':'Customization','Colores de acento, fondo propio y selección de buscador por defecto.':'Accent colors, your own background and a default search engine of your choice.',
+'VPN integrada.':'Built-in VPN.','Sin coste.':'Free of charge.','Protege tu conexión directamente desde el navegador. Sin suscripciones, sin instalar nada más y desarrollada por nosotros.':'Protect your connection right from the browser. No subscriptions, nothing else to install, and built by us.',
+'Precio':'Price','Gratuita':'Free','Instalación':'Installation','Incluida en VyronGx':'Included in VyronGx','Desarrollo':'Development','Propio':'In-house','DISPOSITIVO':'DEVICE','CIFRADO':'ENCRYPTED','RED VYRON':'VYRON NETWORK',
+'Una red propia,':'A network of our own,','también sin wifi.':'even without wifi.','Estamos construyendo una red única en la que navegador y desarrollo forman un solo sistema. El objetivo: que muchas páginas de la Red Vyron sigan funcionando sin conexión wifi.':'We are building a unique network where browser and development form a single system. The goal: for many Vyron Network pages to keep working without a wifi connection.',
+'04 — Monedas Vyron':'04 — Vyron Coins','Tu actividad':'Your activity','se recompensa.':'is rewarded.','Quien usa VyronGx merece algo a cambio. Con las monedas Vyron premiamos la participación en el ecosistema.':'People who use VyronGx deserve something in return. With Vyron Coins we reward participation in the ecosystem.',
+'Saldo de ejemplo':'Sample balance','monedas Vyron':'Vyron coins','Uso del navegador':'Browser use','Actividad en la Red Vyron':'Vyron Network activity','Participación en la comunidad':'Community participation',
+'05 — Seguridad y privacidad':'05 — Security and privacy','Tus datos,':'Your data,','bajo tu control.':'under your control.','Bloqueo de rastreadores y anuncios, señal “No rastrear”, HTTPS preferente y Modo Infantil con búsqueda segura para perfiles de menores.':'Tracker and ad blocking, the “Do Not Track” signal, HTTPS-first browsing and a Kids Mode with safe search for minors’ profiles.',
+'Política de privacidad':'Privacy policy','VyronGx guarda en tu dispositivo el historial reciente, los accesos rápidos y los ajustes. Puedes borrarlos cuando quieras. La vinculación con una cuenta de Google es voluntaria y reversible. No vendemos datos personales.':'VyronGx stores your recent history, quick shortcuts and settings on your own device. You can delete them at any time. Linking a Google account is voluntary and reversible. We do not sell personal data.',
+'Permisos y cookies':'Permissions and cookies','Cada sitio necesita tu autorización para usar cámara, micrófono y cookies. Puedes revisarla o revocarla en cualquier momento.':'Each site needs your authorization to use the camera, microphone and cookies. You can review or revoke it at any time.',
+'Modo Infantil':'Kids Mode','Activa la búsqueda segura y bloquea sitios restringidos en el perfil que elijas.':'Turns on safe search and blocks restricted sites on the profile you choose.',
+'Términos de uso':'Terms of use','El uso de VyronGx implica la aceptación de estos términos. El texto completo estará disponible en el momento del lanzamiento.':'Using VyronGx implies acceptance of these terms. The full text will be available at launch.',
+'Descarga':'Download','Instala VyronGx.':'Install VyronGx.','Gratis para Windows. Incluye el navegador y VyronVPN.':'Free for Windows. Includes the browser and VyronVPN.','Descargar para Windows':'Download for Windows','Sistema':'System','Gratuito':'Free','Incluye':'Includes','Navegador + VPN':'Browser + VPN',
+'Hablemos.':'Let’s talk.','Soporte, prensa, alianzas o sugerencias. Respondemos a todos los mensajes.':'Support, press, partnerships or suggestions. We answer every message.','Soporte':'Support','Prensa y alianzas':'Press and partnerships','Enviar mensaje':'Send message','Nombre':'Name','Correo electrónico':'Email','Mensaje':'Message',
+'Privacidad':'Privacy','Términos':'Terms','© 2026 VyronGx. Todos los derechos reservados.':'© 2026 VyronGx. All rights reserved.','La descarga estará disponible próximamente.':'Download coming soon.'};
+var lang='en',nodes=[],tw=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),nn;
+while(nn=tw.nextNode()){var kk=nn.nodeValue.replace(/\s+/g,' ').trim();if(EN[kk]&&nn.parentNode.nodeName!=='SCRIPT')nodes.push([nn,kk,nn.nodeValue.match(/^\s*/)[0],nn.nodeValue.match(/\s*$/)[0]])}
+var phs=[].map.call(document.querySelectorAll('[placeholder]'),function(e){return [e,e.getAttribute('placeholder')]}),mt=document.querySelector('meta[name=description]'),mes=mt.content,tes=document.title;
+function T(s){return lang==='en'&&EN[s]||s}
+function apply(l){lang=l;document.documentElement.lang=l;var en=l==='en';
+nodes.forEach(function(x){x[0].nodeValue=x[2]+(en?EN[x[1]]:x[1])+x[3]});
+phs.forEach(function(x){x[0].placeholder=en?EN[x[1]]:x[1]});
+document.title=en?EN[tes]:tes;mt.content=en?EN[mes]:mes;
+$('#lg').innerHTML=en?'<b>EN</b> / ES':'EN / <b>ES</b>';
+document.querySelectorAll('[data-n]').forEach(function(el){if(el.textContent!=='0')el.textContent=(+el.dataset.n).toLocaleString(en?'en-US':'es-ES')});
+try{localStorage.setItem('vx-lang',l)}catch(e){}}
+$('#lg').addEventListener('click',function(){apply(lang==='en'?'es':'en')});
+var sv;try{sv=localStorage.getItem('vx-lang')}catch(e){}
+apply(sv==='es'?'es':'en');
 var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');x.target.querySelectorAll('[data-n]').forEach(count);io.unobserve(x.target)}})},{threshold:.15});
 document.querySelectorAll('.rv').forEach(function(el,i){el.style.transitionDelay=(i%3)*70+'ms';io.observe(el)});
 </script>
