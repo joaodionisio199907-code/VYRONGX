@@ -1,45 +1,53 @@
 # ⚡ Vyron GX Browser
 
-**Vyron GX** es un navegador de escritorio ultrarrápido diseñado para la nueva generación de usuarios Web3, creadores de contenido y gamers. Combina una arquitectura optimizada de bajo consumo de CPU/RAM con un ecosistema financiero estilo Revolut y herramientas de privacidad integradas.
+**Vyron GX** is an ultra-fast desktop browser designed for the next generation of Web3 users, content creators, and gamers. It combines an optimized, low-resource CPU/RAM architecture with a Revolut-inspired financial ecosystem and built-in privacy tools.
 
 ---
 
-## ✨ Características Principales
+## ✨ Key Features
 
-- **💎 Vyron Vault (Cartera Cripto Integrada):**
-  - Panel lateral deslizable (configurable a izquierda o derecha).
-  - Soporte nativo para **Phantom** (Solana) y **MetaMask** (EVM / Base).
-  - Integración próxima con **Pump.fun** *(En desarrollo)*.
-- **🪙 Ecosistema VyRon Token (Base Network):**
-  - Interfaz limpia inspirada en Revolut para gestionar tus tokens `VYR`.
-  - **Tweet-to-Earn:** Copia publicaciones promocionales adaptadas automáticamente a tu idioma y gana tokens al compartir en X.
-  - **Meta Streamer:** Sistema de códigos exclusivos para creadores de contenido.
-- **🛡️ VPN Integrada de Un Clic:**
-  - Selector rápido junto a la barra de direcciones (`HTTPS`) con nodos en **América, Europa y Asia**.
-- **🪟 Pestañas Desprendibles y Menú Contextual Avanzado:**
-  - Arrastra cualquier pestaña fuera de la barra para abrirla en una ventana independiente.
-  - Menú clic derecho personalizado con generador instantáneo de **Códigos QR** de la página actual.
+- **💎 Vyron Vault (Integrated Crypto Wallet):**
+  - Slide-out sidebar, configurable on either the left or right side.
+  - Native support for **Phantom** (Solana) and **MetaMask** (EVM / Base).
+  - Upcoming **Pump.fun** integration *(In Development)*.
+
+- **🪙 VyRon Token Ecosystem (Base Network):**
+  - Clean, Revolut-inspired interface for managing your `VYR` tokens.
+  - **Tweet-to-Earn:** Copy promotional posts automatically adapted to your language and earn tokens by sharing them on X.
+  - **Streamer Goals:** An exclusive referral code system for content creators.
+
+- **🛡️ One-Click Built-in VPN:**
+  - Quick-access selector next to the address bar (`HTTPS`), featuring nodes across **North America, Europe, and Asia**.
+
+- **🪟 Detachable Tabs & Advanced Context Menu:**
+  - Drag any tab outside the tab bar to open it in a separate window.
+  - Custom right-click menu featuring an instant **QR Code Generator** for the current webpage.
+
 - **🚀 Vyron Warp SpeedTest:**
-  - Medidor de velocidad y latencia integrado con animaciones fluidas aceleradas por hardware.
-- **🔒 Login 100% Local:**
-  - Sin registros ni servidores externos: tu perfil y preferencias se almacenan localmente en tu máquina.
+  - Built-in internet speed and latency tester with smooth, hardware-accelerated animations.
+
+- **🔒 100% Local Login:**
+  - No registration or external servers required. Your profile and preferences are stored locally on your machine.
+
 - **🧠 Local AI Engine (Ollama):**
-  - *Próximamente:* Controla tus propios modelos LLM locales directamente desde el navegador.
+  - *Coming Soon:* Run and control your own local LLM models directly from your browser.
 
 ---
 
-## 🛠️ Stack Tecnológico
+## 🛠️ Technology Stack
 
-- **Core:** Electron (con aceleración GPU Rasterization y Zero-Copy)
-- **Frontend:** React 18 + Vite
-- **Estilos y Animaciones:** Tailwind CSS + Framer Motion
-- **Iconografía:** Lucide Icons + SVG vectoriales nativos
+- **Core:** Electron (with GPU Rasterization acceleration and Zero-Copy).
+- **Frontend:** React 18 + Vite.
+- **Styling & Animations:** Tailwind CSS + Framer Motion.
+- **Icons:** Lucide Icons + Native Vector SVGs.
 
 ---
 
-## 🚀 Instalación y Ejecución Local
+## 🚀 Installation & Local Development
 
-1. **Clona el repositorio:**
+1. **Clone the repository:**
+
    ```bash
-   git clone [https://github.com/tu-usuario/vyron-gx.git](https://github.com/tu-usuario/vyron-gx.git)
+   git clone https://github.com/your-username/vyron-gx.git
    cd vyron-gx
+   ```
