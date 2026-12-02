@@ -1,4 +1,4 @@
-![Vyron GX Banner](./banner.png)
+![Vyron GX Banner](./01_x_banner_1500x500.png)
 # ⚡ Vyron GX Browser
 
 **Vyron GX** is an ultra-fast desktop browser designed for the next generation of Web3 users, content creators, and gamers. It combines an optimized, low-resource CPU/RAM architecture with a Revolut-inspired financial ecosystem and built-in privacy tools.
