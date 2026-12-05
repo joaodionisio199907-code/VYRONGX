@@ -49,6 +49,6 @@
 1. **Clone the repository:**
 
    ```bash
-   git clone https://github.com/your-username/vyron-gx.git
+   git clone https://github.com/joaodionisio199907-code/VYRONGX.git
    cd vyron-gx
    ```
