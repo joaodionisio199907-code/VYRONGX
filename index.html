@@ -540,6 +540,30 @@ body.v3 #dots{position:fixed;right:16px;top:50%;transform:translateY(-50%);z-ind
 #ecosistema{display:none}
 .mq2,.tkfab{display:none!important}
 #scrollbar2{display:none!important}
+@media (max-width:900px){body.v3 .wf.grid4,body.v3 #wallet .wf{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media (max-width:560px){body.v3 .wf.grid4,body.v3 #wallet .wf{grid-template-columns:minmax(0,1fr)!important}}
+</style>
+<style id="vx-xmas">
+/* ===== Christmas edition ===== */
+body.xm{--a:#ff4d5e;--b:#35e0a1}
+body.xm .aurora i:nth-child(1){background:radial-gradient(circle,rgba(255,60,80,.5),transparent 65%)!important}
+body.xm .aurora i:nth-child(2){background:radial-gradient(circle,rgba(40,220,150,.4),transparent 65%)!important}
+body.xm .g{background-image:linear-gradient(95deg,#ff5a6a,#ffd36b 50%,#4ff0b0)!important}
+body.xm .btn.p,body.xm nav .btn.p{background:linear-gradient(95deg,#e11d48,#ff6b4a)!important}
+#snow{position:fixed;inset:0;width:100%;height:100%;z-index:70;pointer-events:none}
+#lights{position:fixed;top:0;left:0;right:0;height:26px;z-index:120;pointer-events:none;overflow:hidden}
+#lights::before{content:"";position:absolute;left:-2%;right:-2%;top:-14px;height:26px;border-bottom:2px solid #2a2a38;border-radius:0 0 50% 50%/0 0 100% 100%}
+#lights b{position:absolute;top:6px;width:9px;height:13px;border-radius:50% 50% 55% 55%;background:var(--c);box-shadow:0 0 12px 3px var(--c);animation:bulb 1.6s ease-in-out infinite;animation-delay:var(--d)}
+#lights b::before{content:"";position:absolute;left:2px;top:-4px;width:5px;height:5px;background:#3a3a4a;border-radius:1px}
+@keyframes bulb{0%,100%{opacity:1}50%{opacity:.25}}
+.xmpill{display:inline-flex;align-items:center;gap:10px;margin:0 0 18px;padding:8px 16px;border-radius:99px;border:1px solid rgba(255,90,100,.5);background:linear-gradient(95deg,rgba(225,29,72,.22),rgba(40,220,150,.16));font:600 12.5px var(--mf);letter-spacing:.06em;color:#fff}
+.xmpill em{font-style:normal;color:#ffd36b}
+.xmpill span.xe{font-size:16px}
+.hat{position:absolute;pointer-events:none;z-index:2}
+nav .brand{position:relative}
+nav .brand .hat{width:26px;left:-8px;top:-12px;transform:rotate(-18deg)}
+@media (max-width:640px){.xmpill{font-size:11px;padding:7px 12px;flex-wrap:wrap}#lights b:nth-child(even){display:none}}
+@media (prefers-reduced-motion:reduce){#lights b{animation:none}#snow{display:none}}
 </style>
 </head>
 <body class="v3 v4">
@@ -743,7 +767,7 @@ body.v3 #dots{position:fixed;right:16px;top:50%;transform:translateY(-50%);z-ind
   <div class="hd rv"><div class="mono pill" data-i="rm_k">Roadmap</div><h2 data-i="rm_h">Lo que viene, <span class="g">paso a paso.</span></h2><p data-i="rm_p">Seguimos en desarrollo de todo el ecosistema. Esto son planes e ideas, sin fechas fijas ni promesas, y pueden cambiar.</p></div>
   <div class="tkwarn rv" role="alert"><div class="tkw-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ban"/></svg></div><div><h3 data-i="tk_t">Aviso importante sobre el token</h3>
     <ul><li data-i="tk_1">El token de VyronWallet sigue en proceso: todavía no existe y no tiene nombre.</li><li data-i="tk_2">Cualquier sitio, perfil o persona que diga que el token ya está hecho o que puedes comprarlo es una estafa.</li><li data-i="tk_3">Solo anunciaremos novedades en esta web y en nuestros canales oficiales. Nunca te pediremos tu frase de recuperación.</li></ul></div></div>
-  <div class="rmwrap"><ol class="rm" id="rm"><b class="rmorb" aria-hidden="true"></b><li class="rmi rv" data-p="1"><div class="rmnode"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></div><div class="rmc"><span class="rmn">01</span><div class="rmh"><span class="st on" data-i="s_on">Disponible</span></div><h3 data-i="rm1t">Ahora</h3><p data-i="rm1d">VyronGX (navegador y VPN) para Windows. VyronWallet en Android, Windows y dentro del navegador VyronGX.</p></div></li><li class="rmi rv" data-p="2" data-here="1"><div class="rmnode"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-and"/></svg><span class="rmhere" data-i="rm_here">Estamos aquí</span></div><div class="rmc"><span class="rmn">02</span><div class="rmh"><span class="st dev" data-i="s_dev">En desarrollo</span></div><h3 data-i="rm2t">iOS y mejoras</h3><p data-i="rm2d">App de VyronWallet para iPhone en proceso, con más mercados, secciones y rendimiento en todas las versiones.</p></div></li><li class="rmi rv" data-p="3"><div class="rmnode"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-net"/></svg></div><div class="rmc"><span class="rmn">03</span><div class="rmh"><span class="st dev" data-i="s_dev">En desarrollo</span></div><h3 data-i="rm3t">Red Vyron</h3><p data-i="rm3d">Seguimos construyendo la red propia, con páginas que funcionan incluso sin wifi.</p></div></li><li class="rmi rv" data-p="4" data-t=1><div class="rmnode"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-coin"/></svg></div><div class="rmc"><span class="rmn">04</span><div class="rmh"><span class="st " data-i="st_idea">Idea</span><span class="rmtk" data-i="mq_t">Token</span></div><h3 data-i="rm4t">Diseño del token</h3><p data-i="rm4d">Definir el concepto, su utilidad y el reparto. El nombre aún no está decidido y no se ha creado nada.</p></div></li><li class="rmi rv" data-p="5" data-t=1><div class="rmnode"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-lock"/></svg></div><div class="rmc"><span class="rmn">05</span><div class="rmh"><span class="st " data-i="st_plan">Planificado</span><span class="rmtk" data-i="mq_t">Token</span></div><h3 data-i="rm5t">Pruebas y contrato</h3><p data-i="rm5d">Pruebas primero en un entorno controlado y, después, contrato inteligente en la red Base con revisión de seguridad.</p></div></li><li class="rmi rv" data-p="6" data-t=1><div class="rmnode"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-user"/></svg></div><div class="rmc"><span class="rmn">06</span><div class="rmh"><span class="st " data-i="st_idea">Idea</span><span class="rmtk" data-i="mq_t">Token</span></div><h3 data-i="rm6t">Comunidad y recompensas</h3><p data-i="rm6d">Referidos a través de X, códigos para streamers y recompensas temporales para la comunidad.</p></div></li><li class="rmi rv" data-p="7" data-t=1><div class="rmnode"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-shield"/></svg></div><div class="rmc"><span class="rmn">07</span><div class="rmh"><span class="st " data-i="st_fut">Futuro</span><span class="rmtk" data-i="mq_t">Token</span></div><h3 data-i="rm7t">Anuncio oficial</h3><p data-i="rm7d">Cuando esté listo, lo comunicaremos únicamente en nuestros canales oficiales.</p></div></li></ol></div>
+  <div class="rmwrap"><ol class="rm" id="rm"><b class="rmorb" aria-hidden="true"></b><li class="rmi rv" data-p="1"><div class="rmnode"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></div><div class="rmc"><span class="rmn">01</span><div class="rmh"><span class="st on" data-i="s_on">Disponible</span></div><h3 data-i="rm1t">Ahora</h3><p data-i="rm1d">VyronGX (navegador y VPN) para Windows. VyronWallet en Android, Windows y dentro del navegador VyronGX.</p></div></li><li class="rmi rv" data-p="2" data-here="1"><div class="rmnode"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-and"/></svg><span class="rmhere" data-i="rm_here">Estamos aquí</span></div><div class="rmc"><span class="rmn">02</span><div class="rmh"><span class="st dev" data-i="s_dev">En desarrollo</span></div><h3 data-i="rm2t">iOS y mejoras</h3><p data-i="rm2d">App de VyronWallet para iPhone en proceso, con más mercados, secciones y rendimiento en todas las versiones.</p></div></li><li class="rmi rv" data-p="4" data-t=1><div class="rmnode"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-coin"/></svg></div><div class="rmc"><span class="rmn">03</span><div class="rmh"><span class="st " data-i="st_idea">Idea</span><span class="rmtk" data-i="mq_t">Token</span></div><h3 data-i="rm4t">Diseño del token</h3><p data-i="rm4d">Definir el concepto, su utilidad y el reparto. El nombre aún no está decidido y no se ha creado nada.</p></div></li><li class="rmi rv" data-p="5" data-t=1><div class="rmnode"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-lock"/></svg></div><div class="rmc"><span class="rmn">04</span><div class="rmh"><span class="st " data-i="st_plan">Planificado</span><span class="rmtk" data-i="mq_t">Token</span></div><h3 data-i="rm5t">Pruebas y contrato</h3><p data-i="rm5d">Pruebas primero en un entorno controlado y, después, contrato inteligente en la red Base con revisión de seguridad.</p></div></li><li class="rmi rv" data-p="6" data-t=1><div class="rmnode"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-user"/></svg></div><div class="rmc"><span class="rmn">05</span><div class="rmh"><span class="st " data-i="st_idea">Idea</span><span class="rmtk" data-i="mq_t">Token</span></div><h3 data-i="rm6t">Comunidad y recompensas</h3><p data-i="rm6d">Referidos a través de X, códigos para streamers y recompensas temporales para la comunidad.</p></div></li><li class="rmi rv" data-p="7" data-t=1><div class="rmnode"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-shield"/></svg></div><div class="rmc"><span class="rmn">06</span><div class="rmh"><span class="st " data-i="st_fut">Futuro</span><span class="rmtk" data-i="mq_t">Token</span></div><h3 data-i="rm7t">Anuncio oficial</h3><p data-i="rm7d">Cuando esté listo, lo comunicaremos únicamente en nuestros canales oficiales.</p></div></li></ol></div>
   <p class="rmfoot rv" data-i="rm_foot">Planes sujetos a cambios. Por ahora no hay preventa ni oferta de inversión.</p>
 </div></section>
 
@@ -1019,6 +1043,34 @@ setLang(saved&&I[saved]?saved:(I[nl]?nl:'en'),false);
 (function(){var S={"en": ["VyronGX — Private Browser, Free VPN & Crypto Wallet", "VyronGX is a fast, private browser with a free built-in VPN, plus VyronWallet, a non-custodial crypto wallet for Android, Windows and the browser."], "es": ["VyronGX — Navegador privado, VPN gratis y wallet cripto", "VyronGX es un navegador rápido y privado con VPN gratuita integrada, más VyronWallet, una cartera cripto no custodial para Android, Windows y el navegador."], "de": ["VyronGX — Privater Browser, kostenloses VPN & Krypto-Wallet", "VyronGX ist ein schneller, privater Browser mit kostenlosem integriertem VPN sowie VyronWallet, einer Non-Custodial-Krypto-Wallet für Android, Windows und den Browser."], "fr": ["VyronGX — Navigateur privé, VPN gratuit et wallet crypto", "VyronGX est un navigateur rapide et privé avec VPN gratuit intégré, plus VyronWallet, un wallet crypto non custodial pour Android, Windows et le navigateur."], "pt": ["VyronGX — Navegador privado, VPN grátis e carteira cripto", "O VyronGX é um navegador rápido e privado com VPN gratuita integrada, mais a VyronWallet, uma carteira cripto não custodial para Android, Windows e o navegador."], "it": ["VyronGX — Browser privato, VPN gratuita e wallet cripto", "VyronGX è un browser veloce e privato con VPN gratuita integrata, più VyronWallet, un wallet cripto non custodial per Android, Windows e il browser."]};Object.keys(S).forEach(function(l){if(I[l]){I[l].title=S[l][0];I[l].desc=S[l][1]}});
  var sv;try{sv=localStorage.getItem('vx-lang')}catch(e){}
  setLang(sv&&I[sv]?sv:'en',false)})();
+</script>
+<script>
+(function(){
+ var X={"en": "Merry Christmas from VyronGX", "es": "Feliz Navidad de VyronGX", "de": "Frohe Weihnachten von VyronGX", "fr": "Joyeux Noël de la part de VyronGX", "pt": "Feliz Natal da VyronGX", "it": "Buon Natale da VyronGX"},D={"en": "days until Christmas", "es": "días para Navidad", "de": "Tage bis Weihnachten", "fr": "jours avant Noël", "pt": "dias para o Natal", "it": "giorni a Natale"};
+ var b=document.body;b.classList.add('xm');
+ /* luces */
+ var L=document.createElement('div');L.id='lights';L.setAttribute('aria-hidden','true');
+ var cols=['#ff3b4e','#ffd36b','#35e0a1','#6aa8ff'],n=Math.ceil(innerWidth/46);
+ for(var i=0;i<n;i++){var e=document.createElement('b');e.style.cssText='left:'+(i/n*100+1)+'%;--c:'+cols[i%4]+';--d:'+(i%5)*.3+'s;top:'+(5+Math.sin(i/n*Math.PI)*0+((i%2)?3:0))+'px';L.appendChild(e)}
+ b.appendChild(L);
+ /* gorro en el logo del menú */
+ var br=document.querySelector('nav .brand,nav a[href="#inicio"]');if(br){br.style.position='relative';br.insertAdjacentHTML('beforeend','<svg class="hat" viewBox="0 0 64 56" aria-hidden="true"><path d="M8 46C10 22 24 6 46 6c-4 10 2 22 12 40z" fill="#e11d48"/><path d="M4 44h56a6 6 0 0 1 0 12H4a6 6 0 0 1 0-12z" fill="#fff"/><circle cx="50" cy="8" r="7" fill="#fff"/></svg>')}
+ /* pastilla + cuenta atrás en el hero */
+ var hp=document.querySelector('.hero .pill');
+ if(hp){var p=document.createElement('div');p.className='xmpill';p.innerHTML='<span class="xe">🎄</span><span id="xmt"></span><em id="xmd"></em>';hp.parentNode.insertBefore(p,hp);}
+ function days(){var t=new Date(),y=t.getFullYear(),c=new Date(y,11,25);if(t>new Date(y,11,26))c=new Date(y+1,11,25);return Math.max(0,Math.ceil((c-t)/864e5))}
+ function lab(){var l=document.documentElement.lang||'en',t=document.getElementById('xmt'),d=document.getElementById('xmd');if(!t)return;t.textContent=X[l]||X.en;var n=days();d.textContent=n===0?'🎅':('· '+n+' '+(D[l]||D.en))}
+ lab();var sl=window.setLang;window.setLang=function(l,s){sl(l,s);lab()};
+ /* nieve */
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ var c=document.createElement('canvas');c.id='snow';c.setAttribute('aria-hidden','true');b.appendChild(c);var x=c.getContext('2d'),W,H,dpr=Math.min(devicePixelRatio||1,2),F=[];
+ function rs(){W=innerWidth;H=innerHeight;c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0)}rs();addEventListener('resize',rs);
+ var N=W<700?45:110;for(var i=0;i<N;i++)F.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*2.6+.8,v:Math.random()*.9+.35,s:Math.random()*Math.PI*2,w:Math.random()*.012+.004});
+ var sy=0,lastY=scrollY;
+ (function f(){if(!document.hidden){x.clearRect(0,0,W,H);var dy=scrollY-lastY;lastY=scrollY;x.fillStyle='rgba(255,255,255,.88)';
+  F.forEach(function(o){o.s+=o.w*8;o.y+=o.v-dy*.15;o.x+=Math.sin(o.s)*.35;if(o.y>H+5){o.y=-6;o.x=Math.random()*W}if(o.y<-10)o.y=H+4;x.globalAlpha=Math.min(1,o.r/2.2);x.beginPath();x.arc(o.x,o.y,o.r,0,6.283);x.fill()});x.globalAlpha=1}
+  requestAnimationFrame(f)})();
+})();
 </script>
 </body>
 </html>
