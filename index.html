@@ -607,7 +607,7 @@ addEventListener('scroll',onScroll,{passive:true});onScroll();
 
 /* ---------- VyronWallet: enlaces de descarga ---------- */
 /* CAMBIA AQUÍ las URLs cuando subas cada archivo a tu GitHub Release (nombres exactos de archivo). */
-var WALLET_BASE="https://github.com/joaodionisio199907-code/VYRONWALLET/releases/latest/download/";
+var WALLET_BASE="https://github.com/joaodionisio199907-code/VYRONGX/releases/download/v1.3.0/";
 var WALLET_URLS={windows:WALLET_BASE+"VyronWallet-Setup.exe",mac:WALLET_BASE+"VyronWallet.dmg",android:WALLET_BASE+"VyronWallet.apk"};
 $$('a[data-wl]').forEach(function(a){a.href=WALLET_URLS[a.dataset.wl];a.addEventListener('click',function(){toast(T('toast_wl'))})});
 (function(){var ua=navigator.userAgent||'',os=/Android/i.test(ua)?'android':/Mac|iPhone|iPad/i.test(ua)?'mac':'windows';$$('.wbtn').forEach(function(b){b.classList.toggle('rec',b.dataset.os===os);var a=b.querySelector('a.btn');if(a)a.classList.toggle('p',b.dataset.os===os)})})();
